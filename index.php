@@ -6,7 +6,8 @@ $products = array(
     "Apple" => ["price" => 300, "quantity" => 10],
     "Orange" => ["price" => 200, "quantity" => 5],
     "Grapes" => ["price" => 900, "quantity" => 5],
-    "Mango" => ["price" => 100, "quantity" => 8]
+    "Mango" => ["price" => 100, "quantity" => 8],
+    "kwek-kwek" => ["price" => 100, "quantity" => 0]
 );
 
 
@@ -14,17 +15,41 @@ $products = array(
 //==============================///
 $cart =[];
 
-// $item ="Mango";
-// $item2 ="Apple";
 
-// $cart[$item] = $products[$item];
-// $cart[$item2] = $products[$item2];
+$item ="Mango";
+$item2 ="Apple";
 
+$cart[$item] = $products[$item];
+$cart[$item2] = $products[$item2];
 
-array_push($cart, $products["Apple"]['price']);
-array_push($cart, $products["Mango"]['price']);
+$mark = $cart[$item]['quantity'];
+echo "<br>";
 print_r($cart);
 echo "<br>";
+foreach($cart as $item => $details){
+    $mark = $details['quantity'];
+    if($mark > 0){
+    echo "Available pa ito $mark";
+    echo "<br>";
+    }else{
+        echo "Hindi na ito Available";
+    }
+
+}
+
+$currentvalue = 0;
+
+foreach($cart as $item => $details){
+    $mark = $details['price'];
+    $currentvalue = $currentvalue + $mark;
+}
+
+echo $currentvalue;
+
+// array_push($cart, $products["Apple"]['price']);
+// array_push($cart, $products["Mango"]['price']);
+
+
 // $order1 =$cart["Mango"]["price"];
 // echo $order1;
 // $order2 =$cart["Apple"]["price"];
@@ -38,13 +63,14 @@ echo "<br>";
 // echo "<br>";
 
 
-$currentvalue = 0;
 
-for($i = 0; $i < count($cart); $i++){
-    $currentvalue = $currentvalue + $cart[$i];
 
-}
-echo $currentvalue;
+// for($i = 0; $i < count($cart); $i++){
+//     $currentvalue = $currentvalue + $cart[$i];
+
+// }
+// echo $currentvalue;
+
 
 ?>
 
