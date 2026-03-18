@@ -13,11 +13,11 @@ $products = array(
 
 
 //==============================///
-$cart =[];
+$cart = [];
 
 
-$item ="Mango";
-$item2 ="Apple";
+$item = "Mango";
+$item2 = "Apple";
 
 $cart[$item] = $products[$item];
 $cart[$item2] = $products[$item2];
@@ -26,20 +26,19 @@ $mark = $cart[$item]['quantity'];
 echo "<br>";
 print_r($cart);
 echo "<br>";
-foreach($cart as $item => $details){
+foreach ($cart as $item => $details) {
     $mark = $details['quantity'];
-    if($mark > 0){
-    echo "Available pa ito $mark";
-    echo "<br>";
-    }else{
+    if ($mark > 0) {
+        echo "Available pa ito $mark";
+        echo "<br>";
+    } else {
         echo "Hindi na ito Available";
     }
-
 }
 
 $currentvalue = 0;
 
-foreach($cart as $item => $details){
+foreach ($cart as $item => $details) {
     $mark = $details['price'];
     $currentvalue = $currentvalue + $mark;
 }
@@ -84,6 +83,7 @@ echo $currentvalue;
     <title>Document</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -110,15 +110,15 @@ echo $currentvalue;
                 </thead>
                 <tbody>
                     <?php
-                        foreach($products as $fruitname => $details){
-                            echo "<tr>";
-                            echo "<td>$fruitname</td>";
-                            foreach($details as $detailkey => $values){
-                                
-                                echo "<td>$values</td>";
-                            }
-                            echo "<tr>";
+                    foreach ($products as $fruitname => $details) {
+                        echo "<tr>";
+                        echo "<td>$fruitname</td>";
+                        foreach ($details as $detailkey => $values) {
+
+                            echo "<td>$values</td>";
                         }
+                        echo "<tr>";
+                    }
                     ?>
                 </tbody>
             </table>

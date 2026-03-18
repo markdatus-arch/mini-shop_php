@@ -1,0 +1,43 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box ;
+    position: relative  ;
+}
+
+
+.modal-container{
+    background-color: bisque;
+    position: absolute;
+    height: 100px;
+    width: 100px;
+}
+
+
+/* Modal content */
+.modal-content {
+    background-color: #ffffff !important; /* white */
+    color: #000; /* text color black */
+    border-radius: 10px; /* optional: rounded corners */
+}
+
+/* Close button */
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+ nav .navbar{
+    background-color: 	#EE4D2D !important;
+}
