@@ -24,7 +24,7 @@ $cart[$item2] = $products[$item2];
 
 $mark = $cart[$item]['quantity'];
 echo "<br>";
-print_r($cart);
+
 echo "<br>";
 foreach ($cart as $item => $details) {
     $mark = $details['quantity'];
@@ -43,7 +43,6 @@ foreach ($cart as $item => $details) {
     $currentvalue = $currentvalue + $mark;
 }
 
-echo $currentvalue;
 
 // array_push($cart, $products["Apple"]['price']);
 // array_push($cart, $products["Mango"]['price']);

@@ -26,11 +26,11 @@ $cart[] = $products[3];
 
 
 $currentvalue = 0;
-// $count = count($cart);
-echo "<br>";
-// var_dump($cart);
-echo "<br>";
-echo "<br>";
+// // $count = count($cart);
+// echo "<br>";
+// // var_dump($cart);
+// echo "<br>";
+// echo "<br>";
 $quantity = array_column($cart, 'id');
 
 $quantityarray = [];
@@ -43,15 +43,15 @@ foreach ($quantity as $id) {
     }
 }
 
-print_r($quantityarray);  ///quantity
-echo "<br>";
+// print_r($quantityarray);  ///quantity
+// echo "<br>";
 
 
 $price = array_column($cart, 'price');
 
 $price_count = array_count_values($price);
 
-echo "<br>";
+// echo "<br>";
 
 //sum ng dobleng values
 $pricearray = [];
@@ -63,9 +63,9 @@ foreach ($price_count as $value => $count) {
 
 
 $orig_price = array_unique($pricearray);
-var_dump($orig_price);   //prices
-echo "<br>";
-echo "<br>";
+// var_dump($orig_price);   //prices
+// echo "<br>";
+// echo "<br>";
 
 
 
@@ -87,7 +87,7 @@ foreach ($cart as $item) {
 
 $orderSummary = [$orig_orders, $orig_price, $quantityarray];
 $orders = array_values($orderSummary);
-print_r($orderSummary);
+// print_r($orderSummary);
 
 
 $orderSummary = [];
